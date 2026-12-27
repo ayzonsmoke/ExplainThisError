@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Paste a stack trace to get a plain English explanation, source location and practical fixes. Private, local, no sign-in."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>ExplainThisError — Stack traces in plain English</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="./"
+          ><img src="logo.svg" alt="" width="36" height="36" />ExplainThisError</a
+        >
+        <button id="history" aria-label="History" title="History">
+          <i data-icon="history"></i><span>History</span>
+        </button>
+        <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <i data-icon="moon"></i>
+        </button>
+        <a
+          class="github"
+          href="https://github.com/ayzonsmoke/ExplainThisError"
+          target="_blank"
+          rel="noopener"
+          aria-label="GitHub repository"
+          ><i data-icon="github"></i><span>GitHub</span><i data-icon="arrow-up-right"></i
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>
+            Explain this
+            <em
+              >error.<svg viewBox="0 0 190 12" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M3 10 Q75 -2 187 7 Q111 5 46 11"
+                  fill="currentColor"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                /></svg
+            ></em>
+          </h1>
+          <p>Paste an error. Get a plain English explanation and a fix.</p>
+        </div>
+        <img src="mascot.svg" alt="" width="245" height="155" />
+      </section>
+      <section id="editor" aria-label="Error editor">
+        <div class="bar">
+          <label for="input"><i data-icon="terminal"></i>Error input</label>
+          <div class="select">
+            <i data-icon="scan-line"></i><span id="selected">Auto-detect</span
+            ><i data-icon="chevron-down"></i
+            ><select id="lang" aria-label="Language or tool">
+              <option value="">Auto-detect</option>
+            </select>
+          </div>
+          <button id="expand" title="Expand editor" aria-label="Expand editor">
+            <i data-icon="maximize-2"></i>
+          </button>
+        </div>
+        <div class="code">
+          <pre id="numbers" aria-hidden="true">1</pre>
+          <textarea
+            aria-label="Error input"
+            id="input"
+            autocomplete="off"
+            spellcheck="false"
+            autocapitalize="off"
+            wrap="off"
+            placeholder="Paste your error message or stack trace here..."
+          ></textarea>
+        </div>
+        <div class="actions">
+          <button id="paste"><i data-icon="clipboard"></i>Paste</button>
+          <button id="upload" title="Load a text file">
+            <i data-icon="file-up"></i>Upload<span> file</span>
+          </button>
+          <input type="file" id="file" hidden />
+          <button hidden id="clear" title="Clear input" aria-label="Clear input">
+            <i data-icon="x"></i>
+          </button>
+          <button id="run">Explain error<i data-icon="arrow-right"></i></button>
+        </div>
+      </section>
+      <div class="meta">
+        <span><i data-icon="lock-keyhole"></i>Processed locally in your browser</span>
+        <span><kbd id="mod">Ctrl</kbd><kbd>Enter</kbd> to explain</span>
+      </div>
+      <section id="result" tabindex="-1" hidden></section>
+      <section id="examples">
+        <div class="row">
+          <h2>Try an example</h2>
+          <button id="all">View all<i data-icon="arrow-right"></i></button>
+        </div>
+        <div id="cards"></div>
+      </section>
+    </main>
+    <dialog>
+      <div class="row">
+        <h2 id="title"></h2>
+        <button id="close" aria-label="Close"><i data-icon="x"></i></button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

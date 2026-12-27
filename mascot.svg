@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" fill="none" stroke="#201f21" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<title>A very confused little computer</title>
+<defs>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4"><path d="m0 4 4-4" stroke-width="1"/></pattern>
+</defs>
+<ellipse cx="150" cy="167" rx="98" ry="7" fill="#201f21" stroke="none"/>
+<path d="M188 141q59 40 71 3c10-31-40-20-20 2q27 26 45-18"/>
+<path d="m276 133 3-14 13 5-6 12Z" fill="#201f21"/><path d="m282 120 2-6m5 8 3-6" stroke-width="3"/>
+<g transform="rotate(-7 140 110)">
+<path fill="#b7b3aa" d="m105 125 1 22-16 9 101 7 15-10-8-28Z"/>
+<path fill="#fffdf3" d="m90 153 99 6 1 8-100-6Z"/>
+<path fill="#bdb8ae" d="m76 37 30-15q5-3 14-2l93 10q12 2 12 16l-3 76q0 9-7 13l-24 13Z"/>
+<path d="m77 37 29-15q5-3 14-2l93 10q7 1 9 6l-27 12Z" fill="#fffdf3"/>
+<path d="m201 48 22-11-2 86q0 8-7 12l-21 11Z" fill="url(#hatch)" stroke="none"/>
+<path fill="#f6f3ea" d="M70 48Q70 34 84 35l104 10q15 1 14 16l-3 75q0 15-15 14l-104-9q-13-1-13-14Z"/>
+<path fill="#ff633c" d="M82 58q0-11 12-10l82 8q13 1 13 12l-2 45q0 11-12 10l-85-7q-11-1-10-14Z"/>
+<path d="M84 100 86 61q0-10 12-9l77 7q9 1 10 7" stroke-width="5"/>
+<path d="m105 69 14 16m-15 0 16-15m31 3 14 16m-15 0 16-15m-47 29 8-6 7 7 8-6 7 7" stroke-width="6"/>
+<path d="m84 127 30 3m61 5 8 1" stroke-width="5"/>
+<circle cx="163" cy="134" r="2.8" fill="#ff633c" stroke-width="1.8"/>
+<path d="m208 69 1-12m4 10 1-12m4 10 1-12" stroke-width="2.6"/>
+</g>
+<path d="m57 74-31-8 14 17-24 3 34 15-12-13 13-2Z" fill="#ff633c" stroke-width="3"/>
+<path d="m81 30-9-16m22 9-1-13M63 43 49 34m184 55 13-7m-11 19 19 1"/>
+<path d="M238 32q-2-13 9-16c17-5 26 12 13 23l-8 8-1 6" stroke-width="7"/>
+<circle cx="249" cy="65" r="4" fill="#201f21" stroke="none"/>
+<path fill="#fffdf3" d="m44 161 19-14 92 4 13 14-10 9-113-5Z"/>
+<path d="m45 161 111 5 10-3m-111-6 92 4m-86-8 81 3m-71-8-12 13m24-12-10 13m19-10-5 5m16-5-4 6m15-5-3 5m14-6-2 11m12-11 1 11" stroke-width="2"/>
+</svg>
